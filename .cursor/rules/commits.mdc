@@ -1,0 +1,9 @@
+---
+description: Formato obligatorio de los mensajes de commit
+alwaysApply: true
+---
+
+Antes de redactar cualquier commit, lee y cumple la regla de @.claude/rules/commits.md
+(Conventional Commits con emoji: `tipo(alcance): emoji descripción`).
+
+No hagas commit ni push si el usuario no lo pide.
