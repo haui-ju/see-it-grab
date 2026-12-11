@@ -1,0 +1,37 @@
+schema: spec-driven
+
+context: |
+  Language: es
+  All artifacts must be written in es.
+  Keep OpenSpec structural headings and SHALL/MUST keywords in English.
+
+  Project: See It Grab, a browser extension (Chrome and Vivaldi) to download
+  video and audio from a link. Loaded in developer mode, not on the Web Store.
+  Plan and decisions: solutions.md. Market research: benchmark.md.
+  The extension lives in app/ (WXT, React, TypeScript, pnpm).
+  Downloads run in a local Python script using yt-dlp and ffmpeg, connected
+  through Native Messaging. No remote server.
+  Priorities: speed, quality and a fluid UI. UI text is in Spanish.
+  Current phase: Fase 0, a technical proof (see solutions.md).
+
+# Per-artifact rules (optional)
+# Add custom rules for specific artifacts.
+# Example:
+#   rules:
+#     proposal:
+#       - Keep proposals under 500 words
+#       - Always state what is out of scope
+#     tasks:
+#       - Break tasks into chunks of max 2 hours
+
+# Per-operation guidance (optional)
+# Add advisory guidance for how apply and archive work should be conducted.
+# This is separate from artifact rules above.
+# Example:
+#   operations:
+#     apply:
+#       guidance:
+#         - Keep test summaries concise
+#     archive:
+#       guidance:
+#         - Summarize the archive outcome before finishing

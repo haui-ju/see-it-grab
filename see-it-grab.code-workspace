@@ -1,0 +1,7 @@
+{
+  "folders": [{ "name": "🏠 see-it-grab", "path": "." }, { "name": "🧩 app", "path": "./app" }],
+  "settings": {
+    "files.exclude": { "**/node_modules": true },
+    "search.exclude": { "**/node_modules": true, "**/.output": true, "**/.wxt": true },
+  },
+}
