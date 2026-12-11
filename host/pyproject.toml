@@ -1,0 +1,8 @@
+[project]
+name = "see-it-grab-host"
+version = "0.0.0"
+description = "Script local que descarga con yt-dlp para la extensión See It Grab."
+requires-python = ">=3.12"
+dependencies = [
+    "yt-dlp[default,curl-cffi]==2026.12.6",
+]

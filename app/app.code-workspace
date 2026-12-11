@@ -1,8 +1,0 @@
-{
-  "folders": [{ "name": "app", "path": "." }],
-  "settings": {
-    "typescript.tsdk": "node_modules/typescript/lib",
-    "files.exclude": { "**/node_modules": true },
-    "search.exclude": { "**/node_modules": true, "**/.output": true, "**/.wxt": true }
-  }
-}

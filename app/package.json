@@ -2,7 +2,7 @@
   "name": "see-it-grab",
   "version": "0.0.0",
   "private": true,
-  "description": "manifest.json description",
+  "description": "Descarga video y audio pegando un link.",
   "type": "module",
   "scripts": {
     "dev": "wxt",
@@ -15,8 +15,15 @@
     "postinstall": "wxt prepare"
   },
   "dependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "class-variance-authority": "0.7.1",
+    "cn": "0.5.2",
+    "motion": "15.0.2",
+    "radix-ui": "1.8.4",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "tailwindcss": "4.3.5",
+    "zustand": "5.1.0"
   },
   "devDependencies": {
     "@types/react": "19.2.14",
