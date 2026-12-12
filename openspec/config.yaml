@@ -7,12 +7,12 @@ context: |
 
   Project: See It Grab, a browser extension (Chrome and Vivaldi) to download
   video and audio from a link. Loaded in developer mode, not on the Web Store.
-  Plan and decisions: solutions.md. Market research: benchmark.md.
-  The extension lives in app/ (WXT, React, TypeScript, pnpm).
+  Plan and decisions: docs/SOLUTIONS.md. Market research: docs/BENCHMARK.md.
+  The extension lives in project/ui/ (WXT, React, TypeScript, pnpm).
   Downloads run in a local Python script using yt-dlp and ffmpeg, connected
   through Native Messaging. No remote server.
   Priorities: speed, quality and a fluid UI. UI text is in Spanish.
-  Current phase: Fase 0, a technical proof (see solutions.md).
+  Current phase: Fase 0, a technical proof (see docs/SOLUTIONS.md).
 
 # Per-artifact rules (optional)
 # Add custom rules for specific artifacts.

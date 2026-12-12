@@ -48,9 +48,9 @@ Todo commit de este repositorio sigue [Conventional Commits 1.0.0](https://www.c
 
 | Alcance | Qué cubre |
 |---|---|
-| `app` | La extensión (`app/`) |
-| `host` | El script local en Python |
-| `installer` | El instalador |
+| `ui` | La extensión (`project/ui/`) |
+| `engine` | El script local en Python (`project/engine/`) |
+| `installer` | El instalador (`project/scripts/`) |
 | `spec` | OpenSpec (`openspec/`) |
 
 Si el cambio toca varias partes, se omite el alcance.
@@ -60,7 +60,7 @@ Si el cambio toca varias partes, se omite el alcance.
 Llevan `!` antes de los dos puntos y el emoji 💥. Corresponden a una versión major.
 
 ```
-feat(host)!: 💥 cambia el formato de los mensajes con la extensión
+feat(engine)!: 💥 cambia el formato de los mensajes con la extensión
 
 BREAKING CHANGE: hay que volver a ejecutar el instalador.
 ```
@@ -68,11 +68,11 @@ BREAKING CHANGE: hay que volver a ejecutar el instalador.
 ## Ejemplos
 
 ```
-feat(app): ✨ agrega vista previa antes de descargar
-fix(host): 🐛 corrige descargas sin audio en facebook
+feat(ui): ✨ agrega vista previa antes de descargar
+fix(engine): 🐛 corrige descargas sin audio en facebook
 docs: 📝 actualiza el plan de los mvps
-chore(app): 🔧 configura wxt con react
-perf(host): ⚡️ descarga fragmentos en paralelo
+chore(ui): 🔧 configura wxt con react
+perf(engine): ⚡️ descarga fragmentos en paralelo
 ```
 
 Mal:

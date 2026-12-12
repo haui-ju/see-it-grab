@@ -4,7 +4,7 @@
     "allowImportingTsExtensions": true,
     "jsx": "react-jsx",
     // Mismos alias que genera WXT, repetidos aquí para que el CLI de shadcn
-    // cree los componentes dentro de app/.
+    // cree los componentes dentro de ui/.
     "paths": {
       "@": ["./"],
       "@/*": ["./*"],

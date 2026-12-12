@@ -4,7 +4,7 @@ Extensión para descargar video y audio pegando un link.
 
 **Estado:** en planificación. Lo siguiente es la Fase 0 (prueba técnica).
 
-Ver también el [benchmark de otras apps](benchmark.md).
+Ver también el [benchmark de otras apps](BENCHMARK.md).
 
 ## Nombre
 

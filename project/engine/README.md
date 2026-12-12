@@ -1,4 +1,4 @@
-# Host de See It Grab
+# Engine de See It Grab
 
 Script local que descarga con yt-dlp. La extensión se conectará con él por Native Messaging.
 
@@ -16,4 +16,10 @@ uv sync
 
 ```bash
 uv run yt-dlp --version
+```
+
+## Pruebas
+
+```bash
+uv run python -m unittest discover -s tests -v
 ```

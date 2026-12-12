@@ -1,0 +1,14 @@
+{
+  "name": "see-it-grab",
+  "private": true,
+  "scripts": {
+    "ui:install": "pnpm --dir ui install",
+    "engine:install": "./scripts/install.sh",
+    "engine:uninstall": "./scripts/uninstall.sh",
+    "dev": "pnpm --dir ui dev",
+    "build": "pnpm --dir ui build",
+    "compile": "pnpm --dir ui compile",
+    "test": "uv run --project engine python -m unittest discover -s engine/tests -v",
+    "logs": "tail -f engine/host.log"
+  }
+}

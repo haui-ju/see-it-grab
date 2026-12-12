@@ -1,5 +1,5 @@
 {
-  "folders": [{ "name": "🏠 see-it-grab", "path": "." }, { "name": "🧩 app", "path": "./app" }],
+  "folders": [{ "name": "🏠 see-it-grab", "path": "." }, { "name": "🧩 ui", "path": "./project/ui" }, { "name": "⚙️ engine", "path": "./project/engine" }],
   "settings": {
     "files.exclude": { "**/node_modules": true },
     "search.exclude": { "**/node_modules": true, "**/.output": true, "**/.wxt": true },

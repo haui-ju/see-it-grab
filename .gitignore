@@ -13,6 +13,7 @@ stats.html
 stats-*.json
 .wxt
 web-ext.config.ts
+.dev-profile
 
 # Editor directories and files
 .vscode/*
@@ -29,3 +30,6 @@ web-ext.config.ts
 .venv
 __pycache__
 *.pyc
+
+# Generado por install.sh
+project/engine/run.sh
