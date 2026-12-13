@@ -23,3 +23,11 @@ uv run yt-dlp --version
 ```bash
 uv run python -m unittest discover -s tests -v
 ```
+
+## Estructura
+
+| Ruta | Qué hace |
+|---|---|
+| `src/main.py` | Arranca y espera mensajes |
+| `src/messaging/` | Habla con el navegador |
+| `src/downloader/` | Descarga; desde fuera solo se usa lo que exporta `__init__.py` |

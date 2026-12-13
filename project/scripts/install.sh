@@ -39,7 +39,7 @@ cat > "$ROOT/engine/run.sh" <<EOF
 #!/usr/bin/env bash
 unset LD_PRELOAD LD_LIBRARY_PATH
 export PATH="$(dirname "$(command -v node)"):$(dirname "$(command -v ffmpeg)"):/usr/local/bin:/usr/bin:/bin"
-exec "$ROOT/engine/.venv/bin/python" "$ROOT/engine/host.py"
+exec "$ROOT/engine/.venv/bin/python" "$ROOT/engine/src/main.py"
 EOF
 chmod +x "$ROOT/engine/run.sh"
 
